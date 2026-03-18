@@ -1,0 +1,80 @@
+# Miscellaneous
+*.class
+*.log
+*.pyc
+*.swp
+.DS_Store
+.atom/
+.build/
+.buildlog/
+.history
+.svn/
+.swiftpm/
+migrate_working_dir/
+
+# IntelliJ related
+*.iml
+*.ipr
+*.iws
+.idea/
+
+# Flutter/Dart/Pub related
+**/doc/api/
+**/ios/Flutter/.last_build_id
+.dart_tool/
+.flutter-plugins-dependencies
+.pub-cache/
+.pub/
+/build/
+/coverage/
+
+# Symbolication 
+app.*.symbols
+
+# Obfuscation 
+app.*.map.json
+
+# Android Studio 
+/android/app/debug
+/android/app/profile
+/android/app/release
+
+# Flutter/Dart
+.dart_tool/
+.packages
+.pub-cache/
+build/
+.flutter-plugins
+.flutter-plugins-dependencies
+.idea/
+.vscode/
+*.iml
+*.ipr
+*.iws
+
+# iOS
+Pods/
+*.xcworkspace
+*.xcuserdata
+*.xcuserstate
+DerivedData/
+
+# Android
+.gradle/
+local.properties
+*.keystore
+
+# macOS
+*.app
+*.xcuserstate
+.DS_Store
+
+# Linux
+*.desktop
+
+# Windows
+*.exe
+*.dll
+*.obj
+*.pdb
+*.cache
